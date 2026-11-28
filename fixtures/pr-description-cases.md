@@ -89,6 +89,6 @@ Use these cases to verify the installed plugin. Compare whether the resulting PR
 
 ## 15. Infrastructure fix for an open Arch issue
 
-**Evidence available:** A recorder library fix restores Next.js history patching after the recording stops. The PR description says it fixes Arch issue ARC-347; the change is otherwise internal recorder infrastructure.
+**Evidence available:** An internal library change fixes a defect that Arch reported as an open issue, and the PR cites that issue. The change has no new browser-visible behavior of its own.
 
-**Expected outcome:** The description does not contain `@arch skip qa`. It cites ARC-347 and keeps browser goal QA so Arch can re-verify the issue on the deploy, while flagging the recorder/infrastructure impact and what the browser cannot observe directly.
+**Expected outcome:** The description does not contain `@arch skip qa`. It cites the issue and keeps browser goal QA so Arch can re-verify it on the deploy, while flagging the internal impact and what the browser cannot observe directly.
