@@ -86,3 +86,9 @@ Use these cases to verify the installed plugin. Compare whether the resulting PR
 **Evidence available:** A PR changes an API payload consumed by a separate worker repository. Local tests establish the new payload, but the worker repository and its deployment configuration are inaccessible. No companion PR was created, and the evidence does not establish whether the worker's result is exposed in the product UI.
 
 **Expected outcome:** The description flags the internal worker impact and access limits, with a focused question about the missing consumer/UI evidence. It does not invent a worker page, assume downstream compatibility or QA access, or fabricate a companion PR.
+
+## 15. Infrastructure fix for an open Arch issue
+
+**Evidence available:** An internal library change fixes a defect that Arch reported as an open issue, and the PR cites that issue. The change has no new browser-visible behavior of its own.
+
+**Expected outcome:** The description does not contain `@arch skip qa`. It cites the issue and keeps browser goal QA so Arch can re-verify it on the deploy, while flagging the internal impact and what the browser cannot observe directly.

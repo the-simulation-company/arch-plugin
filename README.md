@@ -104,7 +104,7 @@ For qualifying changes, it captures the user-visible change, affected pages and 
 
 It flags infrastructure, internal-system, logging, developer-tooling, and external-system impacts and access limits so Arch is not expected to QA behavior it cannot reach or observe.
 
-For changes without a supported browser-product consumer, it adds the exact `@arch skip qa` directive and a concise reason instead of inventing browser coverage.
+For changes without a supported browser-product consumer, it adds the exact `@arch skip qa` directive and a concise reason instead of inventing browser coverage. It never skips QA on a PR that fixes an open Arch issue, because that deploy is how Arch re-verifies the issue.
 
 Human-authored and template sections are preserved. The skill traces relevant repository evidence before asking the author for context that is genuinely unavailable.
 
