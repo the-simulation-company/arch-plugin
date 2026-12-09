@@ -100,7 +100,7 @@ Then start a new session. See [Devin's update rollout docs](https://docs.devin.a
 
 The `pr-qa-description` skill asks the coding agent to ground the PR description in the diff, relevant tests, and repository template, then decide whether browser goal QA applies.
 
-For qualifying changes, it captures the user-visible change, affected pages and components, navigation, required setup or state, and evidenced behavioral variants and E2E risks.
+For qualifying behavior or browser-visible performance changes, it captures the user-visible change or expected performance impact, affected pages and components, navigation, required setup or state, and evidenced behavioral variants and E2E risks.
 
 It flags infrastructure, internal-system, logging, developer-tooling, and external-system impacts and access limits so Arch is not expected to QA behavior it cannot reach or observe.
 
