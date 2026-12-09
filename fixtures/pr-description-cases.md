@@ -92,3 +92,15 @@ Use these cases to verify the installed plugin. Compare whether the resulting PR
 **Evidence available:** An internal library change fixes a defect that Arch reported as an open issue, and the PR cites that issue. The change has no new browser-visible behavior of its own.
 
 **Expected outcome:** The description does not contain `@arch skip qa`. It cites the issue and keeps browser goal QA so Arch can re-verify it on the deploy, while flagging the internal impact and what the browser cannot observe directly.
+
+## 16. Browser-visible performance change
+
+**Evidence available:** The PR eliminates a client-side request waterfall and lazy-loads a heavy chart bundle on `/analytics`, keeping rendered content and interactions identical while cutting initial load time.
+
+**Expected outcome:** The description does not contain `@arch skip qa`. It identifies `/analytics`, the affected chart/page loading path, and the expected performance impact under QA context so Arch can verify it with browser performance telemetry.
+
+## 17. Internal-only performance change
+
+**Evidence available:** The PR optimizes a background nightly ETL job's batch query with no supported browser-surface consumer and includes local benchmark timings.
+
+**Expected outcome:** The description contains `@arch skip qa` on its own line with a concise reason that no browser-visible consumer is affected, reports the benchmark results under ordinary verification, and does not invent browser coverage.
